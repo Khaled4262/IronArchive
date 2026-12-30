@@ -1,0 +1,29 @@
+# Installed, built or written by tools
+node_modules
+dist
+dev-dist
+coverage
+test-results
+playwright-report
+*.tsbuildinfo
+*.log
+*.local
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+.vscode
+.idea
+
+# Personal data. The slash keeps src/data in.
+/data
+/seed
+personal.json
+!/tests/sample/personal.json
+gym-tracker-*.md
+gym-tracker-*.json
+
+# Settings of AI tools. gym.md holds the set rules that the app reads.
+.claude/*
+!.claude/gym.md

@@ -1,0 +1,6 @@
+.claude
+dist
+/data
+/seed
+package-lock.json
+*.md
