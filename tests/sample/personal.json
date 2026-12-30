@@ -1,0 +1,51 @@
+{
+  "weighIns": [
+    {
+      "date": "2026-09-10",
+      "weightLb": 210
+    },
+    {
+      "date": "2026-11-26",
+      "weightLb": 205
+    },
+    {
+      "date": "2026-12-02",
+      "weightLb": 203.4
+    },
+    {
+      "date": "2026-12-07",
+      "weightLb": 202
+    }
+  ],
+  "goals": [
+    {
+      "type": "bodyweight",
+      "target": 195,
+      "unit": "lb",
+      "targetDate": "2027-06-01",
+      "metric": "weight"
+    },
+    {
+      "type": "lift",
+      "exerciseId": "ex_deadlift",
+      "target": 210,
+      "targetReps": 1,
+      "unit": "kg",
+      "metric": "topSet"
+    }
+  ],
+  "templates": [
+    {
+      "name": "Chest and back",
+      "fromDates": ["2026-12-15", "2026-12-19"]
+    },
+    {
+      "name": "Arms",
+      "fromDates": ["2026-12-16"]
+    },
+    {
+      "name": "Legs",
+      "fromDates": ["2026-12-22"]
+    }
+  ]
+}
